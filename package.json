@@ -1,0 +1,25 @@
+{
+  "name": "isles-and-bridges",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "generate": "node --experimental-strip-types scripts/generate.ts",
+    "verify": "npm test && npm run build",
+    "offline": "npm run build && node scripts/offline.mjs",
+    "play": "node scripts/play.mjs",
+    "format": "prettier --write \"src/**/*.{ts,css}\" \"scripts/*.{ts,mjs}\" \"tests/*.ts\" \"*.{md,json,html}\""
+  },
+  "devDependencies": {
+    "prettier": "3.6.2",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.2"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}
