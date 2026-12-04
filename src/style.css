@@ -2404,3 +2404,7 @@ input[type="checkbox"] {
 .home-layout {
   overflow: hidden;
 }
+
+/* Approved D2 mark, shared by menu and puzzle navigation. */
+.brand .brand-logo{display:block;width:48px;height:48px;object-fit:contain;flex-shrink:0}
+@media(max-width:760px){.brand .brand-logo{width:40px;height:40px}}

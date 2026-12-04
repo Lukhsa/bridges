@@ -175,7 +175,7 @@ function cleanup() {
 function shell(content: string, active = "home", art = REGIONS[region].art) {
   document.body.style.setProperty("--scene", `url('${artURL(art)}')`);
   document.body.dataset.page = active;
-  app.innerHTML = `<div class="scene-backdrop" aria-hidden="true"></div>${motes()}<header class="topbar"><button class="brand" data-action="home" aria-label="Isles and Bridges home">${icon("bridge", 34)}<span>ISLES <small>& BRIDGES</small></span></button><nav aria-label="Main navigation">${[
+  app.innerHTML = `<div class="scene-backdrop" aria-hidden="true"></div>${motes()}<header class="topbar"><button class="brand" data-action="home" aria-label="Isles and Bridges home"><img class="brand-logo" src="${artURL("brand-logo")}" width="48" height="48" alt="" /><span>ISLES <small>& BRIDGES</small></span></button><nav aria-label="Main navigation">${[
     ["story", "map", "Journey"],
     ["daily", "sun", "Daily"],
     ["voyages", "compass", "Voyages"],
